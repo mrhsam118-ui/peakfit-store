@@ -17,7 +17,7 @@ A multi-page responsive online store built strictly with **HTML5** and **CSS3** 
 - `images/` — Local product and store assets
 
 ## Team Task Distribution (4 Members)
-1. **Member 1 (Lead):** Project setup, `css/style.css` base, `index.html`, `about.html`
-2. **Member 2:** `catalogue.html` + 4 catalogue state pages (`category`, `price`, `search`, `empty`)
-3. **Member 3:** `product-01.html` through `product-08.html` + product images
-4. **Member 4:** `login.html`, `register.html`, `cart.html`, `checkout.html`, `confirmation.html`
+1. **Omar AboElmaaty:** Project setup, `css/style.css` base, `index.html`, `about.html`
+2. **Omar Wael:** `catalogue.html` + 4 catalogue state pages (`category`, `price`, `search`, `empty`)
+3. **Omar Hossam:** `product-01.html` through `product-08.html` + product images
+4. **Omar Soliman:** `login.html`, `register.html`, `cart.html`, `checkout.html`, `confirmation.html`
