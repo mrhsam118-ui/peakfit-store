@@ -23,6 +23,20 @@ A multi-page responsive sports and fitness online store built strictly with **HT
 - `css/style.css` — Global and page-specific styles
 - `images/` — Local sports product and store assets
 
+## Official Product Catalog (Single Source of Truth)
+All team members must use these exact product names, categories, prices (in EGP), and image paths:
+
+| ID | Product Name | Category | Price (EGP) | Image Path | Detail Page |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 01 | Adjustable Dumbbell Set (20kg) | Gym Equipment | 1,850 | `images/product-01.jpg` | `product-01.html` |
+| 02 | Non-Slip Pro Yoga Mat | Gym Equipment | 450 | `images/product-02.jpg` | `product-02.html` |
+| 03 | Pull-Up Doorway Bar | Gym Equipment | 620 | `images/product-03.jpg` | `product-03.html` |
+| 04 | Dry-Fit Training T-Shirt | Sportswear | 380 | `images/product-04.jpg` | `product-04.html` |
+| 05 | Flex Running Shorts | Sportswear | 340 | `images/product-05.jpg` | `product-05.html` |
+| 06 | AeroStride Running Shoes | Sportswear | 1,650 | `images/product-06.jpg` | `product-06.html` |
+| 07 | Insulated Gym Shaker Bottle | Accessories | 220 | `images/product-07.jpg` | `product-07.html` |
+| 08 | Padded Weightlifting Gloves | Accessories | 290 | `images/product-08.jpg` | `product-08.html` |
+
 ## Team Task Distribution (4 Members)
 1. **Omar AboElmaaty:** Project setup, `css/style.css` base, `index.html`, `about.html`
 2. **Omar Wael:** `catalogue.html` + 4 catalogue state pages (`category`, `price`, `search`, `empty`)
