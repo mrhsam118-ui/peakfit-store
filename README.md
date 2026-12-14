@@ -42,5 +42,3 @@ All team members must use these exact product names, categories, prices (in EGP)
 2. **Omar Wael:** `catalogue.html` + 4 catalogue state pages (`category`, `price`, `search`, `empty`)
 3. **Omar Hossam:** `product-01.html` through `product-08.html` + product images
 4. **Omar Soliman:** `login.html`, `register.html`, `cart.html`, `checkout.html`, `confirmation.html`
-
-https://github.com/omar-maaty/peakfit-store.git
