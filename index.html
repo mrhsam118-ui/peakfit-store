@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <!--
   Team Name: PeakFit Team
-  Page Purpose: [وظيفة الصفحة هنا]
-  Author: [اسم الطالب المسؤول عن الصفحة]
+  Page Purpose: Home Page - Store introduction, categories, featured products, and value proposition
+  Author: Omar AboElmaaty
 -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PeakFit | Page Title</title>
+  <title>PeakFit | Sports &amp; Fitness Store</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -31,7 +31,126 @@
 
   <!-- Main Page Content -->
   <main class="container">
-    <!-- المحتوى بيتكتب هنا -->
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-content">
+        <span class="badge">New 2026 Collection</span>
+        <h1>Gear Up for Your Next Personal Best</h1>
+        <p>
+          Welcome to PeakFit — your trusted Egyptian online store for durable home gym equipment,
+          breathable sportswear, and everyday training accessories.
+        </p>
+        <div class="hero-actions">
+          <a href="catalogue.html" class="btn">Shop Full Catalogue</a>
+          <a href="about.html" class="btn btn-outline">Gear &amp; Size Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Featured Categories -->
+    <section class="home-section" aria-labelledby="categories-heading">
+      <div class="section-header">
+        <h2 id="categories-heading">Shop by Category</h2>
+        <p>Everything you need for home workouts, gym sessions, and daily runs.</p>
+      </div>
+      <div class="category-grid">
+        <article class="category-card">
+          <h3>Gym Equipment</h3>
+          <p>Adjustable dumbbells, yoga mats, and doorway pull-up bars built for home strength training.</p>
+          <a href="catalogue-category.html" class="text-link">Browse Equipment &rarr;</a>
+        </article>
+        <article class="category-card">
+          <h3>Sportswear</h3>
+          <p>Moisture-wicking t-shirts, flexible running shorts, and lightweight cushioned sneakers.</p>
+          <a href="catalogue.html" class="text-link">Explore Apparel &rarr;</a>
+        </article>
+        <article class="category-card">
+          <h3>Fitness Accessories</h3>
+          <p>Insulated shakers and padded lifting gloves to support every rep and recovery session.</p>
+          <a href="catalogue.html" class="text-link">View Accessories &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Products -->
+    <section class="home-section" aria-labelledby="featured-heading">
+      <div class="section-header">
+        <h2 id="featured-heading">Featured Products</h2>
+        <p>Top-rated gear chosen by athletes and home-fitness enthusiasts across Egypt.</p>
+      </div>
+      <div class="product-grid">
+
+        <article class="product-card">
+          <figure class="product-thumb">
+            <img src="images/product-01.jpg" alt="Adjustable Dumbbell Set 20kg with cast iron plates">
+            <figcaption class="category-tag">Gym Equipment</figcaption>
+          </figure>
+          <div class="product-info">
+            <h3><a href="product-01.html">Adjustable Dumbbell Set (20kg)</a></h3>
+            <p class="product-desc">Space-saving cast iron plates with secure spin-lock collars for progressive strength training.</p>
+            <div class="product-footer">
+              <span class="price">1,850 EGP</span>
+              <a href="product-01.html" class="btn">View Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-thumb">
+            <img src="images/product-04.jpg" alt="Navy Blue Dry-Fit Training T-Shirt">
+            <figcaption class="category-tag">Sportswear</figcaption>
+          </figure>
+          <div class="product-info">
+            <h3><a href="product-04.html">Dry-Fit Training T-Shirt</a></h3>
+            <p class="product-desc">Ultra-lightweight breathable polyester blend engineered to wick sweat during intense workouts.</p>
+            <div class="product-footer">
+              <span class="price">380 EGP</span>
+              <a href="product-04.html" class="btn">View Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <figure class="product-thumb">
+            <img src="images/product-06.jpg" alt="AeroStride Running Shoes with cushioned sole">
+            <figcaption class="category-tag">Sportswear</figcaption>
+          </figure>
+          <div class="product-info">
+            <h3><a href="product-06.html">AeroStride Running Shoes</a></h3>
+            <p class="product-desc">Responsive foam midsole and breathable mesh upper for road running and daily cardio.</p>
+            <div class="product-footer">
+              <span class="price">1,650 EGP</span>
+              <a href="product-06.html" class="btn">View Details</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Why Shop With PeakFit -->
+    <section class="home-section features-box" aria-labelledby="why-heading">
+      <div class="section-header">
+        <h2 id="why-heading">Why Train With PeakFit?</h2>
+        <p>Built by fitness lovers to make quality workout gear accessible without the markup.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-item">
+          <h3>Fast Egypt-Wide Delivery</h3>
+          <p>Orders ship within 24–48 hours to Cairo, Giza, Alexandria, Sharkia, and all governorates.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Tested for Durability</h3>
+          <p>Every dumbbell, mat, and garment is inspected for grip, stitching, and long-term daily use.</p>
+        </article>
+        <article class="feature-item">
+          <h3>Cash on Delivery</h3>
+          <p>Inspect your sports gear at your doorstep and pay in cash or by card with zero hassle.</p>
+        </article>
+      </div>
+    </section>
+
   </main>
 
   <!-- Shared Footer -->
@@ -52,7 +171,7 @@
       <div>
         <h4>Contact</h4>
         <p>Email: support@peakfit-eg.com</p>
-        <p>Phone: +20 100 555 0199</p>
+        <p>Phone: 01021640646</p>
       </div>
     </div>
     <div class="footer-bottom">
