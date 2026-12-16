@@ -205,4 +205,93 @@ main {
 
 /* [Omar Hossam: Product Details] */
 
+/* [Omar Hossam: Product Details] */
+
+.product-detail {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.product-information {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.product-image {
+  width: 50%;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-content {
+  width: 50%;
+}
+
+.product-price {
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.availability {
+  color: green;
+  font-weight: bold;
+}
+
+.add-to-cart {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: var(--primary);
+  color: white;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.add-to-cart:hover {
+  background-color: var(--primary-hover);
+}
+
+.product-specifications {
+  margin-top: 40px;
+}
+
+.product-specifications table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.product-specifications th,
+.product-specifications td {
+  border: 1px solid var(--border);
+  padding: 12px;
+  text-align: left;
+}
+
+.related-products {
+  margin-top: 40px;
+}
+
+.related-products a {
+  color: var(--primary);
+  text-decoration: underline;
+  margin-right: 20px;
+}
+
+@media (max-width: 768px) {
+  .product-information {
+    flex-direction: column;
+  }
+
+  .product-image,
+  .product-content {
+    width: 100%;
+  }
+}
+
 /* [Omar Soliman: Auth, Cart & Checkout] */
